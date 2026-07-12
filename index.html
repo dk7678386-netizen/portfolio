@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Danish Khan · Frontend Developer</title>
+
+<!-- Google Fonts: Sora (display/UI chrome), Inter (body), JetBrains Mono (clock / data) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        fontFamily: {
+          sora: ['Sora', 'sans-serif'],
+          inter: ['Inter', 'sans-serif'],
+          mono: ['JetBrains Mono', 'monospace'],
+        },
+        colors: {
+          accent: {
+            DEFAULT: '#5b6cff',
+            2: '#22d3ee',
+          }
+        }
+      }
+    }
+  }
+
+
+
+  
+</script>
+
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dark font-inter overflow-hidden h-screen w-screen select-none  cursor:none;">
+
+  <!-- ============ WALLPAPER ============ -->
+  <div id="wallpaper" class="wallpaper">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- ============ DESKTOP ============ -->
+  <main id="desktop" class="desktop">
+
+    <!-- ---------- Desktop Icons (left column) ---------- -->
+    <section id="desktop-icons" class="desktop-icons" aria-label="Desktop applications">
+
+     <button class="dt-icon" data-app="about" aria-label="Open About Me">
+  <span class="dt-icon-glyph"><i class="fa-solid fa-user"></i></span>
+  <span class="dt-icon-label">About Me</span>
+</button>
+
+     <button class="dt-icon" data-app="projects" aria-label="Open Projects">
+  <span class="dt-icon-glyph"><i class="fa-solid fa-folder-open"></i></span>
+  <span class="dt-icon-label">Projects</span>
+</button>
+
+     <button class="dt-icon" data-app="skills" aria-label="Open Skills">
+  <span class="dt-icon-glyph"><i class="fa-solid fa-bolt"></i></span>
+  <span class="dt-icon-label">Skills</span>
+</button>
+
+      <button class="dt-icon" data-app="resume" aria-label="Open Resume">
+  <span class="dt-icon-glyph"><i class="fa-solid fa-file-lines"></i></span>
+  <span class="dt-icon-label">Resume</span>
+</button>
+      <button class="dt-icon" data-app="contact" aria-label="Open Contact">
+        <span class="dt-icon-glyph">
+    <i class="fa-solid fa-address-book"></i>
+</span>
+  <span class="dt-icon-label">Contact</span>
+</button>
+
+<button class="dt-icon" data-external="https://github.com/dk7678386-netizen?tab=repositories" aria-label="Open GitHub in new tab">
+  <span class="dt-icon-glyph"><i class="fa-brands fa-github"></i></span>
+  <span class="dt-icon-label">GitHub</span>
+</button>
+
+      <button class="dt-icon" data-external="https://www.linkedin.com/in/danishkhanoffical" aria-label="Open LinkedIn in new tab">
+  <span class="dt-icon-glyph"><i class="fa-brands fa-linkedin"></i></span>
+  <span class="dt-icon-label">LinkedIn</span>
+</button>
+
+    </section>
+
+    <!-- ---------- Windows layer ---------- -->
+    <section id="windows-layer" class="windows-layer" aria-label="Application windows">
+
+      <!-- ===== ABOUT ME ===== -->
+      <div class="app-window" id="window-about" data-app="about" style="width:560px; height:520px; top:70px; left:120px;">
+        <header class="win-titlebar">
+         <div class="win-title">
+  <span class="win-title-glyph"><i class="fa-solid fa-user"></i></span>
+  About Me
+</div>
+          <div class="win-controls">
+            <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">&#8211;</button>
+            <button class="win-btn win-max" data-action="maximize" aria-label="Maximize">&#9723;</button>
+            <button class="win-btn win-close" data-action="close" aria-label="Close">&#10005;</button>
+          </div>
+        </header>
+        <div class="win-body about-body">
+          <div class="about-hero">
+            <img src="assets/images/profile.png" alt="Danish Khan" class="about-avatar">
+            <div class="about-status"><span class="pulse-dot"></span>Available for freelance work</div>
+            <h1 class="about-name">Danish Khan</h1>
+            <p class="about-role">Front‑End Web Developer</p>
+            <p class="about-intro">
+              I build responsive, user-friendly interfaces with HTML5, Tailwind CSS, JavaScript (ES6+)
+              and React.js — currently pairing that with a BS in Accounting &amp; Finance at IUB.
+              I like clean component structure, small performance wins, and shipping things that feel solid to use.
+            </p>
+            <div class="about-actions">
+              <a href="assets/resume.pdf" download class="btn-primary">
+                <span>⬇</span> Download CV
+              </a>
+              <a href="https://github.com/dk7678386-netizen?tab=repositories" target="_blank" rel="noopener" class="btn-ghost">GitHub</a>
+              <a href="https://www.linkedin.com/in/danishkhanoffical" target="_blank" rel="noopener" class="btn-ghost">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+        <div class="win-resize-handle"></div>
+      </div>
+
+      <!-- ===== PROJECTS ===== -->
+      <div class="app-window" id="window-projects" data-app="projects" style="width:680px; height:560px; top:60px; left:200px;">
+        <header class="win-titlebar">
+          <div class="win-title"><span class="dt-icon-glyph"><i class="fa-solid fa-folder-open"></i></span>Projects</div>
+          <div class="win-controls">
+            <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">&#8211;</button>
+            <button class="win-btn win-max" data-action="maximize" aria-label="Maximize">&#9723;</button>
+            <button class="win-btn win-close" data-action="close" aria-label="Close">&#10005;</button>
+          </div>
+        </header>
+        <div class="win-body projects-body">
+          <div class="projects-grid">
+
+            <article class="project-card">
+              <div class="project-thumb"><i class="fa-solid fa-hospital"></i></div>
+              <h3>hospital Website (Frontend)</h3>
+             <p><p>Modern responsive web application built with HTML5, Tailwind CSS, and JavaScript.</p></p>
+              <div class="project-tags"><span>HTML5</span><span>Tailwind</span><span>js</span></div>
+              <div class="project-actions">
+               <a href="https://deluxe-squirrel-aabdf8.netlify.app/" target="_blank" rel="noopener" class="btn-ghost-sm">
+  Live Demo
+</a>
+                <a href="https://github.com/dk7678386-netizen?tab=repositories" target="_blank" rel="noopener" class="btn-ghost-sm">GitHub</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-thumb"><i class="fa-solid fa-globe"></i></div>
+              <h3>Website Demos (Frontend)</h3>
+               <p>Modern responsive web application built with HTML5, Tailwind CSS, and JavaScript.</p>
+               <div class="project-tags"><span>HTML5</span><span>Tailwind</span><span>js</span></div>
+              <div class="project-actions">
+                <a href="https://glistening-mermaid-24630b.netlify.app/" target="_blank" rel="noopener" class="btn-ghost-sm">Live Demo</a>
+                <a href="https://github.com/dk7678386-netizen?tab=repositories" target="_blank" rel="noopener" class="btn-ghost-sm">GitHub</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-thumb"><i class="fa-solid fa-cart-shopping"></i></div>
+              <h3>VELORA (Frontend)</h3>
+               <p>Modern responsive web application built with HTML5, Tailwind CSS, and JavaScript.</p>
+               <div class="project-tags"><span>HTML5</span><span>Tailwind</span><span>js</span></div>
+              <div class="project-actions">
+                 <a href="https://velorapr.netlify.app/" target="_blank" rel="noopener" class="btn-ghost-sm">Live Demo</a>
+                <a href="https://github.com/dk7678386-netizen?tab=repositories" target="_blank" rel="noopener" class="btn-ghost-sm">GitHub</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-thumb"><i class="fa-solid fa-rocket"></i></div>
+              <h3>Bitzonic Website (Frontend)</h3>
+             <p>Modern responsive web application built with HTML5, Tailwind CSS, and JavaScript.</p>
+              <div class="project-tags"><span>HTML5</span><span>Tailwind</span><span>js</span></div>
+              <div class="project-actions">
+                <a href="https://bitzonicpro.netlify.app/" target="_blank" rel="noopener" class="btn-ghost-sm">Live Demo</a>
+                <a href="https://github.com/dk7678386-netizen?tab=repositories" target="_blank" rel="noopener" class="btn-ghost-sm">GitHub</a>
+              </div>
+            </article>
+
+            <!-- <article class="project-card">
+              <div class="project-thumb">🧮</div>
+              <h3>Calculator</h3>
+              <p>A calculator supporting the full set of basic arithmetic operations, built in vanilla JS.</p>
+              <div class="project-tags"><span>JavaScript</span></div>
+              <div class="project-actions">
+                <span class="btn-demo-disabled" title="Live demo coming soon">Live Demo <em>soon</em></span>
+                <a href="https://github.com/dk7678386-netizen?tab=repositories" target="_blank" rel="noopener" class="btn-ghost-sm">GitHub</a>
+              </div>
+            </article> -->
+
+          </div>
+        </div>
+        <div class="win-resize-handle"></div>
+      </div>
+
+      <!-- ===== SKILLS ===== -->
+      <div class="app-window" id="window-skills" data-app="skills" style="width:520px; height:480px; top:90px; left:340px;">
+        <header class="win-titlebar">
+          <div class="win-title"><span class="dt-icon-glyph"><i class="fa-solid fa-bolt"></i></span>Skills</div>
+          <div class="win-controls">
+            <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">&#8211;</button>
+            <button class="win-btn win-max" data-action="maximize" aria-label="Maximize">&#9723;</button>
+            <button class="win-btn win-close" data-action="close" aria-label="Close">&#10005;</button>
+          </div>
+        </header>
+        <div class="win-body skills-body">
+          <div class="skills-grid">
+            <div class="skill-card" style="--pct:90%"><span class="skill-glyph"><i class="fa-brands fa-html5"></i></span><span class="skill-name">HTML</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-card" style="--pct:85%"> <span class="skill-glyph"><i class="fa-brands fa-css3-alt"></i></span><span class="skill-name">CSS</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-card" style="--pct:88%">
+  <span class="skill-glyph"><i class="devicon-tailwindcss-original colored"></i></span>
+  <span class="skill-name">Tailwind CSS</span>
+  <div class="skill-bar"><div class="skill-fill"></div></div>
+</div>
+
+            <div class="skill-card" style="--pct:82%"><span class="skill-glyph"><i class="fa-brands fa-js"></i></span><span class="skill-name">JavaScript</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+           <div class="skill-card" style="--pct:70%">
+  <span class="skill-glyph"><i class="devicon-react-original colored"></i></span>
+  <span class="skill-name">React</span>
+  <div class="skill-bar"><div class="skill-fill"></div></div>
+</div>
+
+            <div class="skill-card" style="--pct:80%">  <span class="skill-glyph"><i class="fa-brands fa-git-alt"></i></span><span class="skill-name">Git</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-card" style="--pct:80%">
+  <span class="skill-glyph"><i class="fa-brands fa-github"></i></span>
+  <span class="skill-name">GitHub</span>
+  <div class="skill-bar"><div class="skill-fill"></div></div>
+</div>
+            <div class="skill-card" style="--pct:90%">
+  <span class="skill-glyph"><i class="fa-solid fa-mobile-screen-button"></i></span>
+  <span class="skill-name">Responsive Design</span>
+  <div class="skill-bar"><div class="skill-fill"></div></div>
+</div>
+          </div>
+        </div>
+        <div class="win-resize-handle"></div>
+      </div>
+
+      <!-- ===== RESUME ===== -->
+      <div class="app-window" id="window-resume" data-app="resume" style="width:600px; height:540px; top:80px; left:260px;">
+        <header class="win-titlebar">
+          <div class="win-title"><span class="dt-icon-glyph"><i class="fa-solid fa-file-lines"></i></span>Resume</div>
+          <div class="win-controls">
+            <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">&#8211;</button>
+            <button class="win-btn win-max" data-action="maximize" aria-label="Maximize">&#9723;</button>
+            <button class="win-btn win-close" data-action="close" aria-label="Close">&#10005;</button>
+          </div>
+        </header>
+        <div class="win-body resume-body">
+
+          <div class="resume-section">
+            <h4>Education</h4>
+            <div class="resume-item">
+              <div class="resume-item-top">
+                <strong>BS Accounting &amp; Finance</strong>
+                <span class="resume-tag">Present</span>
+              </div>
+              <p class="resume-sub">The Islamia University of Bahawalpur (IUB)</p>
+              <p class="resume-desc">Coursework: Financial Accounting, Cost Accounting, Corporate Finance, Business Statistics, Economics.</p>
+            </div>
+          </div>
+
+          <div class="resume-section">
+            <h4>Experience</h4>
+            <div class="resume-item">
+              <div class="resume-item-top">
+                <strong>Self‑Directed Frontend Development</strong>
+                <span class="resume-tag">Ongoing</span>
+              </div>
+              <p class="resume-sub">Independent projects &amp; coursework</p>
+              <p class="resume-desc">Building real-world frontend projects — portfolio sites, an e‑commerce UI, a weather app, a todo app and a calculator — to practice responsive design, REST API integration, and Git workflows.</p>
+            </div>
+          </div>
+
+          <div class="resume-section">
+            <h4>Certifications</h4>
+            <div class="resume-chips">
+              <span>Front‑End Web Development</span>
+              <span>Responsive Web Design</span>
+              <span>JavaScript Programming</span>
+            </div>
+          </div>
+
+          <a href="assets/resume.pdf" download class="btn-primary resume-download">
+            <span>⬇</span> Download Resume (PDF)
+          </a>
+        </div>
+        <div class="win-resize-handle"></div>
+      </div>
+
+      <!-- ===== CONTACT ===== -->
+      <div class="app-window" id="window-contact" data-app="contact" style="width:480px; height:560px; top:75px; left:420px;">
+        <header class="win-titlebar">
+          <div class="win-title"><span class="win-title-glyph">✉️</span>Contact</div>
+          <div class="win-controls">
+            <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">&#8211;</button>
+            <button class="win-btn win-max" data-action="maximize" aria-label="Maximize">&#9723;</button>
+            <button class="win-btn win-close" data-action="close" aria-label="Close">&#10005;</button>
+          </div>
+        </header>
+        <div class="win-body contact-body">
+
+          <div class="contact-direct">
+            <a href="mailto:danishdawar12000@gmail.com" class="contact-row">
+    <span class="contact-icon">
+        <i class="fa-solid fa-envelope"></i>
+    </span>
+    <span>danishdawar12000@gmail.com</span>
+</a>
+            <a href="tel:+923354380054" class="contact-row">
+    <span class="contact-icon">
+        <i class="fa-solid fa-phone"></i>
+        \
+        <i class="fa-brands fa-whatsapp"></i>
+    </span>
+    <span>0335-4380054</span>
+</a>
+          </div>
+
+          <form id="contact-form" class="contact-form">
+            <label class="field">
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" required>
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" required>
+            </label>
+            <label class="field">
+              <span>Message</span>
+              <textarea name="message" rows="4" placeholder="Say hello..." required></textarea>
+            </label>
+            <button type="submit" class="btn-primary contact-submit">Send Message</button>
+            <p id="contact-status" class="contact-status"></p>
+          </form>
+
+          <div class="contact-socials">
+            <a href="https://github.com/dk7678386-netizen?tab=repositories" target="_blank" rel="noopener" class="social-pill">🐙 GitHub</a>
+            <a href="https://www.linkedin.com/in/danishkhanoffical" target="_blank" rel="noopener" class="social-pill">💼 LinkedIn</a>
+            <a href="https://wa.me/923354380054" target="_blank" rel="noopener" class="social-pill">💬 WhatsApp</a>
+          </div>
+        </div>
+        <div class="win-resize-handle"></div>
+      </div>
+
+    </section>
+
+    <!-- ---------- Start Menu (spotlight launcher) ---------- -->
+    <div id="start-menu" class="start-menu">
+      <div class="start-menu-header">
+        <img src="assets/images/profile.png" alt="Danish Khan" class="start-avatar">
+        <div>
+          <p class="start-name">Danish Khan</p>
+          <p class="start-role">Front‑End Web Developer</p>
+        </div>
+      </div>
+      <div class="start-menu-grid">
+        <button class="start-item" data-app="about"><span class="dt-icon-glyph"><i class="fa-solid fa-user"></i></span>About Me</button>
+        <button class="start-item" data-app="projects"><span class="dt-icon-glyph"><i class="fa-solid fa-folder-open"></i></span>Projects</button>
+        <button class="start-item" data-app="skills"><span class="dt-icon-glyph"><i class="fa-solid fa-bolt"></i></span>Skills</button>
+        <button class="start-item" data-app="resume"><span class="dt-icon-glyph"><i class="fa-solid fa-file-lines"></i></span>Resume</button>
+        <button class="start-item" data-app="contact"><span class="dt-icon-glyph"><i class="fa-brands fa-whatsapp"></i></span>Contact</button>
+        <button class="start-item" data-external="https://github.com/dk7678386-netizen?tab=repositories"><span class="dt-icon-glyph"><i class="fa-brands fa-github"></i></span>GitHub</button>
+        <button class="start-item" data-external="https://www.linkedin.com/in/danishkhanoffical"> <span class="dt-icon-glyph"><i class="fa-brands fa-linkedin"></i></span>LinkedIn</button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ============ TASKBAR ============ -->
+  <footer id="taskbar" class="taskbar">
+    <button id="start-btn" class="start-btn" aria-label="Open Start Menu">
+      <span class="start-orb"></span>
+    </button>
+
+    <div id="taskbar-apps" class="taskbar-apps" aria-label="Running applications"></div>
+
+    <div class="taskbar-right">
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark and light mode">
+    <span class="theme-icon theme-icon-sun">
+        <i class="fa-solid fa-sun"></i>
+    </span>
+    <span class="theme-icon theme-icon-moon">
+        <i class="fa-solid fa-moon"></i>
+    </span>
+</button>
+      <div class="taskbar-clock">
+        <span id="clock-time">--:--</span>
+        <span id="clock-date">--- --, ----</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="js/theme.js"></script>
+  <script src="js/window.js"></script>
+  <script src="js/drag.js"></script>
+  <script src="js/desktop.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
